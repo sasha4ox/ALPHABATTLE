@@ -11,6 +11,8 @@ sourcemap.json
 /ServerPackages/
 /DevPackages/
 /node_modules/
+__pycache__/
+*.pyc
 
 # Secrets and local environment
 .env

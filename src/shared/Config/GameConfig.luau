@@ -3,7 +3,7 @@
 local GameTypes = require(script.Parent.Parent.Types.GameTypes)
 local GameConstants = require(script.Parent.Parent.Constants.GameConstants)
 
--- Default selections only. Language packs and localized UI are added in later phases.
+-- UI language and learning language stay independent. Both default to Ukrainian.
 local defaultLanguages: GameTypes.LanguageSettings = table.freeze({
 	uiLanguage = GameConstants.Languages.Ukrainian,
 	learningLanguage = GameConstants.Languages.Ukrainian,
